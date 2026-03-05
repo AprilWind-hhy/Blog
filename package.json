@@ -1,0 +1,20 @@
+{
+  "name": "blog-backend",
+  "version": "1.0.0",
+  "description": "个人博客系统后端（Node.js + Express）",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "db:init": "node src/scripts/initDb.js"
+  },
+  "keywords": [
+    "blog",
+    "express",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {}
+}
